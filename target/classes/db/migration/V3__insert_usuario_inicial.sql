@@ -1,0 +1,1 @@
+INSERT INTO usuarios (login, senha) VALUES ('mirella', '$2a$10$Yrl0h.Z9y4A50brSlE8VauRdYyTAlKOeqqvuWIe34aTck9ZQRqML2');
